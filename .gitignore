@@ -12,6 +12,10 @@
 !Makefile
 !*.wbt
 !*.md
+!*.pdf
+!*.png
+!*.jpg
+!*.jpeg
 
 #Un-ignore this file
 !.gitignore
