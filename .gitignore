@@ -5,8 +5,8 @@
 !*/
 
 #Un-ignore specific extensions
-!.adb
-!.ads
+!*.adb
+!*.ads
 !*.c
 !*.h
 !Makefile
